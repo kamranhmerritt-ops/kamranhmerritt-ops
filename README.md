@@ -1,16 +1,25 @@
-## Hi there 👋
+<div align="center">
+  <img src="assets/overture.svg" width="100%" alt="Kamran Merritt: government student, builder, violist. Law, AI and music." />
+</div>
 
-<!--
-**kamranhmerritt-ops/kamranhmerritt-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 01 / About me
 
-Here are some ideas to get you started:
+I'm a Government student at the University of Texas at Austin with interests in law, artificial intelligence, entrepreneurship, and classical music.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 02 / Three disciplines, one curiosity
+
+| The rule | The signal | The score |
+| :--- | :--- | :--- |
+| Law & public policy | Technology & entrepreneurship | Viola & orchestral performance |
+
+## 03 / Public GitHub activity
+
+<img src="assets/activity.svg" width="100%" alt="Public GitHub profile statistics." />
+
+<sub>Public profile counts only.</sub>
+
+---
+
+<div align="center">
+  <sub>Always learning, always building.</sub>
+</div>

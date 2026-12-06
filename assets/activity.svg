@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 135" width="1000" height="135" role="img" aria-label="Public GitHub activity">
+<rect x="1" y="1" width="998" height="133" rx="14" fill="#141b24" stroke="#46515e"/>
+<style>text{font-family:ui-monospace,Consolas,monospace}.label{font-size:12px;letter-spacing:1.8px;fill:#a7afba}.value{font-size:36px;font-weight:700;fill:#f2a166}.footer{font-size:11px;fill:#a7afba}</style>
+<path d="M331 27V102M657 27V102" stroke="#34404b"/>
+<text x="36" y="48" class="label">PUBLIC REPOSITORIES</text><text x="36" y="92" class="value">2</text><text x="362" y="48" class="label">FOLLOWERS</text><text x="362" y="92" class="value">2</text><text x="688" y="48" class="label">FOLLOWING</text><text x="688" y="92" class="value">1</text>
+<text x="964" y="120" text-anchor="end" class="footer">REFRESHED 2026-12-06 UTC</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" role="img" aria-labelledby="title desc">
+  <title id="title">Kamran Merritt — The human interface</title>
+  <desc id="desc">An editorial terminal card connecting law, artificial intelligence, and the viola through a musical staff, a signal waveform, and a balance-scale motif.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#181c23"/><stop offset="1" stop-color="#0b1119"/></linearGradient>
+    <linearGradient id="signal" x1="0" x2="1"><stop stop-color="#f39b56"/><stop offset=".55" stop-color="#f8d6a1"/><stop offset="1" stop-color="#78c4cb"/></linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3a36f"/><stop offset=".5" stop-color="#a34b27"/><stop offset="1" stop-color="#51281c"/></linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#f1ddc4" opacity=".075"/></pattern>
+    <clipPath id="panel"><rect x="1" y="1" width="998" height="458" rx="18"/></clipPath>
+    <style>
+      .mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.serif{font-family:Georgia,'Times New Roman',serif}.small{font-size:12px;letter-spacing:2px}.muted{fill:#a7afba}.cream{fill:#f2e5d2}.orange{fill:#f2a166}.line{stroke:#34404b;stroke-width:1}.trace{stroke-dasharray:9 12;animation:drift 10s linear infinite}.pulse{animation:glow 3s ease-in-out infinite}@keyframes drift{to{stroke-dashoffset:-84}}@keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.trace,.pulse{animation:none}}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="998" height="458" rx="18" fill="url(#bg)" stroke="#46515e"/>
+  <g clip-path="url(#panel)">
+    <path d="M570 0H1000V460H570Z" fill="url(#dots)"/>
+    <path d="M0 44H1000M0 404H1000" stroke="#36414b"/>
+    <circle cx="26" cy="23" r="4" fill="#e5a478"/><circle cx="40" cy="23" r="4" fill="#bda681"/><circle cx="54" cy="23" r="4" fill="#70aaa8"/>
+    <text x="76" y="27" class="mono small muted">KM / RESEARCH &amp; DEVELOPMENT</text>
+    <text x="970" y="27" text-anchor="end" class="mono small muted">AUSTIN · TX</text>
+    <text x="40" y="85" class="mono small orange">01 / THE HUMAN INTERFACE</text>
+    <text x="37" y="156" class="serif cream" font-size="63" font-weight="bold" letter-spacing="-2">Kamran</text>
+    <text x="37" y="221" class="serif cream" font-size="63" font-weight="bold" letter-spacing="-2">Merritt<tspan fill="#f2a166">.</tspan></text>
+    <path d="M40 244H100" stroke="#f2a166" stroke-width="3"/>
+    <text x="40" y="276" class="mono cream" font-size="15">Government @ UT Austin</text>
+    <text x="40" y="300" class="mono muted" font-size="13">Law · artificial intelligence · product</text>
+    <text x="40" y="342" class="serif cream" font-size="18" font-style="italic">Rules, signals, and the spaces between.</text>
+    <text x="40" y="369" class="mono muted" font-size="12">STUDENT / BUILDER / VIOLIST</text>
+    <path d="M518 68V383" class="line"/>
+    <!-- An original musical score, balancing the legal and signal motifs. -->
+    <g transform="translate(552 75)">
+      <text x="0" y="10" class="mono small orange">02 / COUNTERPOINT</text>
+      <text x="413" y="10" text-anchor="end" class="mono" font-size="11" fill="#a7afba">FORM · SIGNAL · SOUND</text>
+      <g stroke="#455461" opacity=".7" stroke-width="1"><path d="M0 67H413M0 83H413M0 99H413M0 115H413M0 131H413"/></g>
+      <g fill="#f0bb87" stroke="#f0bb87" stroke-width="1.6"><ellipse cx="16" cy="115" rx="6" ry="4" transform="rotate(-18 16 115)"/><path d="M22 114V82"/><ellipse cx="48" cy="99" rx="6" ry="4" transform="rotate(-18 48 99)"/><path d="M54 98V66"/><ellipse cx="80" cy="83" rx="6" ry="4" transform="rotate(-18 80 83)"/><path d="M86 82V50"/></g>
+      <!-- Scale of justice -->
+      <g transform="translate(125 38)" stroke="#d8ad7e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M0 119H102M22 116H80M51 5V115M11 29H91M15 29L0 70H30Z M87 29L72 70H102Z"/>
+        <path d="M0 70Q15 88 30 70M72 70Q87 88 102 70" fill="#d8ad7e" fill-opacity=".12"/>
+        <circle cx="51" cy="5" r="5" fill="#d8ad7e"/>
+      </g>
+      <!-- Hand-drawn viola, rendered entirely as vector paths. -->
+      <g transform="translate(302 116) rotate(23)" stroke-linejoin="round">
+        <path d="M-7 -94L-7 -44C-18 -52 -40 -45 -39 -24C-38 -6 -18 -5 -24 9C-30 20 -47 22 -45 47C-43 75 -20 86 0 84C20 86 43 75 45 47C47 22 30 20 24 9C18 -5 38 -6 39 -24C40 -45 18 -52 7 -44L7 -94Z" fill="url(#wood)" stroke="#edb38b" stroke-width="2"/>
+        <path d="M-2 -99Q-15 -109 -7 -119Q7 -125 10 -113L6 -99Z" fill="#b57449" stroke="#edb38b" stroke-width="1.5"/>
+        <path d="M-8 -94L8 -94L12 30H-12Z" fill="#232126" stroke="#6d4231"/>
+        <path d="M-16 25Q0 18 16 25L15 30H-15Z" fill="#edb38b"/>
+        <path d="M-12 46L-6 70H6L12 46Z" fill="#25232a" stroke="#d6a16f"/>
+        <path d="M-5 -98L-5 56M-1.5 -98L-1.5 58M1.5 -98L1.5 58M5 -98L5 56" stroke="#e3d1b6" stroke-width=".65"/>
+        <g stroke="#332421" stroke-width="2" fill="none"><path d="M-27 14Q-36 9 -29 4M-29 4Q-16 9 -27 31Q-35 40 -27 43M27 14Q36 9 29 4M29 4Q16 9 27 31Q35 40 27 43"/><path d="M-33 23L-23 25M33 23L23 25"/></g>
+        <path d="M61 -109L61 79" stroke="#e8c5a0" stroke-width="2"/><path d="M66 -109V79" stroke="#b08157" stroke-width=".9"/>
+      </g>
+      <path d="M0 222H20Q32 222 37 209T52 222H70Q80 222 89 193T105 222H130Q138 222 146 235T160 222H183L194 208 206 251 218 185 230 238 241 222H260Q275 222 283 208T299 222H322Q335 222 345 203T362 222H413" fill="none" stroke="url(#signal)" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M0 222H20Q32 222 37 209T52 222H70Q80 222 89 193T105 222H130Q138 222 146 235T160 222H183L194 208 206 251 218 185 230 238 241 222H260Q275 222 283 208T299 222H322Q335 222 345 203T362 222H413" fill="none" stroke="#fff0d4" stroke-width="1" class="trace" opacity=".85"/>
+      <circle cx="413" cy="222" r="4" fill="#83cfce" class="pulse"/>
+      <text x="0" y="278" class="mono small muted">LAW</text><text x="207" y="278" text-anchor="middle" class="mono small muted">AI</text><text x="413" y="278" text-anchor="end" class="mono small muted">MUSIC</text>
+    </g>
+    <text x="40" y="436" class="mono small orange">§ 01</text><text x="97" y="436" class="mono" font-size="12" fill="#a7afba">BUILDING SYSTEMS FOR PEOPLE</text>
+    <text x="966" y="436" class="mono" font-size="12" fill="#a7afba" text-anchor="end">RESEARCH / PROTOTYPE / ITERATE</text>
+  </g>
+</svg>
